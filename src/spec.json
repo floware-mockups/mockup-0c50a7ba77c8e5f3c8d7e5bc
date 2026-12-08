@@ -1,0 +1,255 @@
+{
+  "title": "Inventario degli arredi scolastici",
+  "description": "Gestione degli arredi per aula, quantità e stato di conservazione, con viste di sintesi e dettaglio.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "panoramica-arredi",
+      "title": "Panoramica arredi",
+      "description": "Riepilogo dell'inventario per categoria e condizione.",
+      "metrics": [
+        {
+          "label": "Arredi registrati",
+          "value": "48"
+        },
+        {
+          "label": "In buono stato",
+          "value": "31"
+        },
+        {
+          "label": "Da verificare",
+          "value": "11"
+        },
+        {
+          "label": "Da sostituire",
+          "value": "6"
+        }
+      ],
+      "columns": [
+        "Categoria",
+        "Aula",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Sedie",
+          "Aula Lumo",
+          "18",
+          "Buono"
+        ],
+        [
+          "Banchi",
+          "Aula Vela",
+          "16",
+          "Buono"
+        ],
+        [
+          "Armadi",
+          "Aula Nubi",
+          "2",
+          "Da verificare"
+        ],
+        [
+          "Lavagne",
+          "Aula Rugiada",
+          "1",
+          "Buono"
+        ],
+        [
+          "Sedie",
+          "Aula Brezza",
+          "14",
+          "Da sostituire"
+        ],
+        [
+          "Banchi",
+          "Aula Cometa",
+          "15",
+          "Da verificare"
+        ],
+        [
+          "Armadi",
+          "Aula Ginestra",
+          "3",
+          "Buono"
+        ],
+        [
+          "Lavagne",
+          "Aula Prisma",
+          "1",
+          "Da verificare"
+        ]
+      ],
+      "form": [
+        "Categoria",
+        "Aula",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    },
+    {
+      "id": "arredi-per-aula",
+      "title": "Arredi per aula",
+      "description": "Elenco degli arredi assegnati alle singole aule.",
+      "metrics": [
+        {
+          "label": "Aule censite",
+          "value": "8"
+        },
+        {
+          "label": "Categorie presenti",
+          "value": "4"
+        },
+        {
+          "label": "Unità da verificare",
+          "value": "11"
+        }
+      ],
+      "columns": [
+        "Categoria",
+        "Aula",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Sedie",
+          "Aula Lumo",
+          "18",
+          "Buono"
+        ],
+        [
+          "Banchi",
+          "Aula Lumo",
+          "18",
+          "Buono"
+        ],
+        [
+          "Armadi",
+          "Aula Lumo",
+          "2",
+          "Da verificare"
+        ],
+        [
+          "Lavagne",
+          "Aula Lumo",
+          "1",
+          "Buono"
+        ],
+        [
+          "Sedie",
+          "Aula Vela",
+          "16",
+          "Da verificare"
+        ],
+        [
+          "Banchi",
+          "Aula Vela",
+          "16",
+          "Buono"
+        ],
+        [
+          "Armadi",
+          "Aula Vela",
+          "1",
+          "Buono"
+        ],
+        [
+          "Lavagne",
+          "Aula Vela",
+          "1",
+          "Da sostituire"
+        ]
+      ],
+      "form": [
+        "Categoria",
+        "Aula",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    },
+    {
+      "id": "verifiche-conservazione",
+      "title": "Verifiche di conservazione",
+      "description": "Arredi da controllare o sostituire, con quantità e aula di riferimento.",
+      "metrics": [
+        {
+          "label": "Da verificare",
+          "value": "11"
+        },
+        {
+          "label": "Da sostituire",
+          "value": "6"
+        },
+        {
+          "label": "Aule coinvolte",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Categoria",
+        "Aula",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Sedie",
+          "Aula Brezza",
+          "14",
+          "Da sostituire"
+        ],
+        [
+          "Banchi",
+          "Aula Cometa",
+          "15",
+          "Da verificare"
+        ],
+        [
+          "Armadi",
+          "Aula Nubi",
+          "2",
+          "Da verificare"
+        ],
+        [
+          "Lavagne",
+          "Aula Prisma",
+          "1",
+          "Da verificare"
+        ],
+        [
+          "Sedie",
+          "Aula Quarzo",
+          "12",
+          "Da verificare"
+        ],
+        [
+          "Banchi",
+          "Aula Rugiada",
+          "13",
+          "Da sostituire"
+        ],
+        [
+          "Armadi",
+          "Aula Brezza",
+          "1",
+          "Da verificare"
+        ],
+        [
+          "Sedie",
+          "Aula Ginestra",
+          "10",
+          "Da sostituire"
+        ]
+      ],
+      "form": [
+        "Categoria",
+        "Aula",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    }
+  ],
+  "layout": "cruscotto"
+}
